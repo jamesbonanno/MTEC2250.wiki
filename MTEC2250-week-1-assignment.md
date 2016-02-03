@@ -1,1 +1,39 @@
-MTEC2250 week 1 assignment 
+# MTEC2250 week 1 assignment 
+
+# this is a large header
+
+## medium header
+
+### smaller header
+
+###### max of 6 pound signs
+
+**this is bold**
+
+_this is italics_
+
+`var x = 0;`
+
+`serial.println(x);`
+
+* arduino
+ * mega
+* LED
+* buttion
+
+1. pizza
+2. ice cream
+ 2. chocolate
+ 2. cookies 
+ 2. chips
+3. shrimp
+4. salad
+
+[google](http://www.google.com)
+
+[see my code ](https://github.com/jamesbonanno/MTEC2250/blob/master/README.md)
+
+![luigi's chinese cowboy impression is so offensive that mario's stomach ulcer practically explodes and he is unable to ask luigi to stop being so fucking racist.
+](http://i.imgur.com/uRbrpaK.jpg)
+
+hello
