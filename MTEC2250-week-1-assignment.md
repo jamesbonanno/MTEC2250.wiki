@@ -43,4 +43,4 @@ hello
 
 this is comcept 1: [ac holder]( MTEC2250/AC.holder.obj )
 
-this is comcept 2: [hand cranked generater]( MTEC2250/portable hand crankable battery.pptx )
+this is comcept 2: [hand cranked generater] ( MTEC2250/hand.crank.generater.obj )
