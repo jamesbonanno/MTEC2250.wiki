@@ -1,4 +1,3 @@
-# MTEC2250 week 1 assignment 
 
 # this is a large header
 
@@ -46,3 +45,5 @@ this is comcept 1: [ac holder]( MTEC2250/AC.holder.obj )
 this is comcept 2: [hand cranked generater] ( MTEC2250/hand.crank.generater.obj )
 
 this is comcept 3: [world peace buttion]( MTEC2250/button.FBX )
+
+[Homework](https://github.com/jamesbonanno/MTEC2250/wiki/week-1-hw-done)# MTEC2250 week 1 assignment 
