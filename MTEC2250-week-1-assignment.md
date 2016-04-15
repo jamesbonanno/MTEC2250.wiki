@@ -50,4 +50,4 @@ this is comcept 3: [world peace buttion]( MTEC2250/button.FBX )
 
 
 
-[stoplight]
+[stoplight](https://github.com/jamesbonanno/MTEC2250/blob/master/12970281_10208134921066657_576828190_o.jpg)
