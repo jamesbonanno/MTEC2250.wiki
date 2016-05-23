@@ -54,4 +54,4 @@ this is comcept 3: [world peace buttion]( MTEC2250/button.FBX )
 
 [button-led](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160406_172605.jpg)
 
-[mode_switch](https://github.com/jamesbonanno/MTEC2250/blob/master/modescode)
+[mode_switch](https://github.com/jamesbonanno/MTEC2250/blob/master/modescode) and [the circuit](https://123d.circuits.io/circuits/1746742-the-unnamed-circuit)
