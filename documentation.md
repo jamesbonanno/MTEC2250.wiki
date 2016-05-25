@@ -17,7 +17,7 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________
 [month 3](https://github.com/jamesbonanno/MTEC2250/blob/master/month3-april_16) < documentation of the 3rd month
 
-[code p2]([code ](https://github.com/jamesbonanno/MTEC2250/blob/master/final_code_p1))
+[code p2](https://github.com/jamesbonanno/MTEC2250/blob/master/final_code_p2)
 
 [model 4](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
