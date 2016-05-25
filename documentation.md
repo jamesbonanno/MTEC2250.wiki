@@ -19,6 +19,8 @@ ________________________________________________________________________________
 
 [code p1](https://github.com/jamesbonanno/MTEC2250/blob/master/final_code_p1)
 
+[circuity diagram](https://github.com/jamesbonanno/MTEC2250/blob/master/FE5WFKDIBWHEFZR.MEDIUM.jpg)
+
 [1st circuity](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
 [month 3](https://github.com/jamesbonanno/MTEC2250/blob/master/month3-april_16) < documentation of the 3rd month
