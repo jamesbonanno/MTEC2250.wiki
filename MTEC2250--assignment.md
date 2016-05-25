@@ -77,10 +77,17 @@ assignment 5 + 6
 
 [my first model](https://github.com/jamesbonanno/MTEC2250/blob/master/turner.PNG)
 _______________________________________________________________________________________________________________
+assignment 7
 
+[stoplight]()
 
-[stoplight](https://github.com/jamesbonanno/MTEC2250/blob/master/12970281_10208134921066657_576828190_o.jpg)
+[image of](https://github.com/jamesbonanno/MTEC2250/blob/master/12970281_10208134921066657_576828190_o.jpg)
+_______________________________________________________________________________________________________________
+assignment 8
 
-[button-led](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160406_172605.jpg)
+[button-led code](https://github.com/jamesbonanno/MTEC2250/blob/master/button-led_code)
+
+[button-led image](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160406_172605.jpg)
+_______________________________________________________________________________________________________________
 
 [mode_switch](https://github.com/jamesbonanno/MTEC2250/blob/master/modescode) and [the circuit](https://123d.circuits.io/circuits/1746742-the-unnamed-circuit)
