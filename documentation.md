@@ -1,7 +1,7 @@
 [who,what,where,when,and why](https://github.com/jamesbonanno/MTEC2250/blob/master/document)
 
 ___________________________________________________________________________________________________
-[month 1 ](https://github.com/jamesbonanno/MTEC2250/blob/master/month-1-feb_16)
+[month 1 ](https://github.com/jamesbonanno/MTEC2250/blob/master/month-1-feb_16) < documentation of the 1st month
 
 [model](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160224_173448.jpg)
 
@@ -9,15 +9,15 @@ ________________________________________________________________________________
 
 [drawn](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160224_173501.jpg)
 ______________________________________________________________________________________________________
-[month 2](https://github.com/jamesbonanno/MTEC2250/blob/master/month2-march_16)
+[month 2](https://github.com/jamesbonanno/MTEC2250/blob/master/month2-march_16) < documentation of the 2nd month
 
 [1st circuity](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
-[month 3](https://github.com/jamesbonanno/MTEC2250/blob/master/month3-april_16)
+[month 3](https://github.com/jamesbonanno/MTEC2250/blob/master/month3-april_16) < documentation of the 3rd month
 
 [model 4](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
-[month 4](https://github.com/jamesbonanno/MTEC2250/blob/master/month4-may16)
+[month 4](https://github.com/jamesbonanno/MTEC2250/blob/master/month4-may16) < documentation of the 4th month
 
 [2nd circuitry](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_173728085.jpg)
 ______________________________________________________________________________________________________
