@@ -1,6 +1,7 @@
 [who,what,where,when,and why](https://github.com/jamesbonanno/MTEC2250/blob/master/document)
 
-___________________________________________________________________________________________________
+[list of components](https://github.com/jamesbonanno/MTEC2250/blob/master/items_list)
+_____________________________________________________________________________________________
 [month 1 ](https://github.com/jamesbonanno/MTEC2250/blob/master/month-1-feb_16) < documentation of the 1st month
 
 [concept1: AC holder](https://github.com/jamesbonanno/MTEC2250/blob/master/AC.holder.obj)
