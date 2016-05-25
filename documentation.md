@@ -3,6 +3,12 @@
 ___________________________________________________________________________________________________
 [month 1 ](https://github.com/jamesbonanno/MTEC2250/blob/master/month-1-feb_16) < documentation of the 1st month
 
+[concept1: AC holder](https://github.com/jamesbonanno/MTEC2250/blob/master/AC.holder.obj)
+
+[concept2: world peace button](https://github.com/jamesbonanno/MTEC2250/blob/master/button.FBX)
+
+[concept3: hand crank generater](https://github.com/jamesbonanno/MTEC2250/blob/master/hand.crank.generater.obj)
+
 [model](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160224_173448.jpg)
 
 [model+drawn](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160224_173508.jpg)
