@@ -21,11 +21,13 @@ ________________________________________________________________________________
 
 [circuity diagram](https://github.com/jamesbonanno/MTEC2250/blob/master/FE5WFKDIBWHEFZR.MEDIUM.jpg)
 
-[1st circuity](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
+[1st circuity "modded"](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
 [month 3](https://github.com/jamesbonanno/MTEC2250/blob/master/month3-april_16) < documentation of the 3rd month
 
 [code p2](https://github.com/jamesbonanno/MTEC2250/blob/master/final_code_p2)
+
+[circuity diagram](https://github.com/jamesbonanno/MTEC2250/blob/master/v11.png)
 
 [model 4](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
