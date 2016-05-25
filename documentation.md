@@ -11,9 +11,13 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________
 [month 2](https://github.com/jamesbonanno/MTEC2250/blob/master/month2-march_16) < documentation of the 2nd month
 
+[code p1](https://github.com/jamesbonanno/MTEC2250/blob/master/final_code_p1)
+
 [1st circuity](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
 [month 3](https://github.com/jamesbonanno/MTEC2250/blob/master/month3-april_16) < documentation of the 3rd month
+
+[code p2]([code ](https://github.com/jamesbonanno/MTEC2250/blob/master/final_code_p1))
 
 [model 4](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_144907079.jpg)
 ______________________________________________________________________________________________________
