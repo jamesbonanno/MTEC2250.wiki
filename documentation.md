@@ -45,4 +45,6 @@ ________________________________________________________________________________
 [month 4](https://github.com/jamesbonanno/MTEC2250/blob/master/month4-may16) < documentation of the 4th month
 
 [2nd circuitry](https://github.com/jamesbonanno/MTEC2250/blob/master/IMG_20160511_173728085.jpg)
+
+[finished product](https://github.com/jamesbonanno/MTEC2250/blob/master/20160525_152232.jpg)
 ______________________________________________________________________________________________________
