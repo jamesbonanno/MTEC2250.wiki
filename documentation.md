@@ -1,3 +1,5 @@
+[demographic](https://github.com/jamesbonanno/MTEC2250/blob/master/demographic)
+
 [who,what,where,when,and why](https://github.com/jamesbonanno/MTEC2250/blob/master/document)
 
 [list of components](https://github.com/jamesbonanno/MTEC2250/blob/master/items_list)
