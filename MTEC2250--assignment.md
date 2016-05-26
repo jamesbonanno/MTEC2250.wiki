@@ -79,7 +79,7 @@ assignment 5 + 6
 _______________________________________________________________________________________________________________
 assignment 7
 
-[stoplight]()
+[stoplight](https://github.com/jamesbonanno/MTEC2280/blob/master/stoplight%20code)
 
 [image of](https://github.com/jamesbonanno/MTEC2250/blob/master/12970281_10208134921066657_576828190_o.jpg)
 _______________________________________________________________________________________________________________
